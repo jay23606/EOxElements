@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.0](https://github.com/EOX-A/EOxElements/compare/elements-utils-v1.3.3...elements-utils-v1.4.0) (2026-12-22)
+
+
+### Features
+
+* Add stripUndefined helper to elements-utils ([#2773](https://github.com/EOX-A/EOxElements/issues/2773)) ([d715b53](https://github.com/EOX-A/EOxElements/commit/d715b53963e31bf03df383d5017a3dd9966f5067))
+
 ## [1.3.3](https://github.com/EOX-A/EOxElements/compare/elements-utils-v1.3.2...elements-utils-v1.3.3) (2026-12-10)
 
 
